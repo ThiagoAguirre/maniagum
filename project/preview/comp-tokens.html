@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .tok { width:64px; height:64px; border-radius:50%; display:grid; place-items:center; font:700 18px var(--font-sans); color:#EFE3CA; position:relative; flex-shrink:0; }
+  .tok.b1 { background: linear-gradient(160deg, #6F8B5A, #354632); box-shadow: 0 0 0 2px #B59866; }
+  .tok.b2 { background: linear-gradient(160deg, #4A6FA5, #1F365A); box-shadow: 0 0 0 2px #B59866; }
+  .tok.b3 { background: linear-gradient(160deg, #B0413E, #5C1E1D); box-shadow: 0 0 0 2px #B59866; }
+  .tok.active { animation: candle-breath 2.4s cubic-bezier(0.2,0.6,0.2,1) infinite; }
+  .tok.obscured { opacity: 0.5; filter: grayscale(0.4); }
+  .hp { position:absolute; bottom:-4px; left:50%; transform: translateX(-50%); background:#0F1115; color:#E6E2D8; font:600 10px var(--font-mono); padding:1px 5px; border-radius: var(--r-1); border:1px solid #2A2F38; white-space:nowrap; }
+  .hp.low { color:#E89A98; border-color:#5C1E1D; }
+  .lab { font:11px/1.3 var(--font-sans); color:var(--ink-300); text-align:center; margin-top: 14px;}
+  .row-t { display:flex; gap: 24px; align-items:flex-start; justify-content:space-around; padding-top: 14px;}
+  .col-t { display:flex; flex-direction:column; align-items:center; }
+</style>
+</head>
+<body>
+  <div class="row-t">
+    <div class="col-t"><div class="tok b1"><span>BR</span><div class="hp">38 / 38</div></div><div class="lab">default</div></div>
+    <div class="col-t"><div class="tok b1 active"><span>BR</span><div class="hp">24 / 38</div></div><div class="lab">active turn</div></div>
+    <div class="col-t"><div class="tok b3"><span>K</span><div class="hp low">4 / 22</div></div><div class="lab">bloodied</div></div>
+    <div class="col-t"><div class="tok b2 obscured"><span>EL</span><div class="hp">12 / 28</div></div><div class="lab">obscured</div></div>
+    <div class="col-t">
+      <div class="tok" style="background:#1F242C; box-shadow:0 0 0 2px #B59866; color:#8A8472; font-size:13px;">?</div>
+      <div class="lab">unknown</div>
+    </div>
+  </div>
+</body></html>

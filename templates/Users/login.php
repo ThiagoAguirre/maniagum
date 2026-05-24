@@ -4,60 +4,76 @@
  */
 $this->assign('title', 'Entrar');
 ?>
-<style>
-.auth-container {
-    max-width: 400px;
-    margin: 4rem auto;
-    padding: 2rem;
-}
-.auth-container h2 { text-align: center; margin-bottom: 2rem; }
-.auth-divider {
-    text-align: center;
-    color: #aaa;
-    margin: 1.5rem 0;
-    font-size: 0.9rem;
-}
-.social-buttons {
-    display: flex;
-    gap: 1rem;
-}
-.social-buttons .button { flex: 1; text-align: center; }
-.btn-google { background-color: #4285F4; color: #fff; border: none; }
-.btn-google:hover { background-color: #3367d6; color: #fff; }
-.btn-github { background-color: #24292e; color: #fff; border: none; }
-.btn-github:hover { background-color: #111; color: #fff; }
-.auth-footer { text-align: center; margin-top: 1.5rem; font-size: 0.9rem; }
-</style>
+<div class="auth-wrap">
+    <div class="auth-card">
+        <div class="auth-mark">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Maniagum" style="height:48px;width:48px;">
+              <defs>
+                <radialGradient id="lm-bg" cx="50%" cy="40%" r="65%">
+                  <stop offset="0%" stop-color="#1F242C"/>
+                  <stop offset="100%" stop-color="#0F1115"/>
+                </radialGradient>
+                <linearGradient id="lm-bevel" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#F6E4B5"/>
+                  <stop offset="100%" stop-color="#7A5A22"/>
+                </linearGradient>
+              </defs>
+              <circle cx="48" cy="48" r="46" fill="url(#lm-bg)" stroke="url(#lm-bevel)" stroke-width="2"/>
+              <g transform="translate(48 48)">
+                <polygon points="0,-30 26,-15 26,15 0,30 -26,15 -26,-15" fill="#0F1115" stroke="#E2B45C" stroke-width="1.5"/>
+                <polygon points="0,-30 26,-15 0,0" fill="none" stroke="#B59866" stroke-width="0.75"/>
+                <polygon points="0,-30 -26,-15 0,0" fill="none" stroke="#B59866" stroke-width="0.75"/>
+                <polygon points="26,-15 26,15 0,0" fill="none" stroke="#B59866" stroke-width="0.75"/>
+                <polygon points="-26,-15 -26,15 0,0" fill="none" stroke="#B59866" stroke-width="0.75"/>
+                <polygon points="0,30 26,15 0,0" fill="none" stroke="#B59866" stroke-width="0.75"/>
+                <polygon points="0,30 -26,15 0,0" fill="none" stroke="#B59866" stroke-width="0.75"/>
+                <text x="0" y="6" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="14" font-weight="700" fill="#E2B45C" letter-spacing="0.06em">XX</text>
+              </g>
+            </svg>
+        </div>
 
-<div class="auth-container">
-    <h2>Entrar</h2>
+        <h1 class="auth-title">Entrar</h1>
 
-    <?= $this->Flash->render() ?>
+        <?= $this->Flash->render() ?>
 
-    <?= $this->Form->create(null, ['url' => ['controller' => 'Users', 'action' => 'login']]) ?>
-        <?= $this->Form->control('email', [
-            'label' => 'E-mail',
-            'type' => 'email',
-            'required' => true,
-            'placeholder' => 'seu@email.com',
+        <?= $this->Form->create(null, [
+            'url' => ['controller' => 'Users', 'action' => 'login'],
+            'class' => 'auth-form',
         ]) ?>
-        <?= $this->Form->control('password', [
-            'label' => 'Senha',
-            'type' => 'password',
-            'required' => true,
-            'placeholder' => '••••••••',
-        ]) ?>
-        <?= $this->Form->button('Entrar', ['class' => 'button', 'style' => 'width:100%']) ?>
-    <?= $this->Form->end() ?>
 
-    <div class="auth-divider">— ou entre com —</div>
+            <div class="field">
+                <label class="lab" for="email">E-mail</label>
+                <?= $this->Form->control('email', [
+                    'label'       => false,
+                    'type'        => 'email',
+                    'required'    => true,
+                    'placeholder' => 'seu@email.com',
+                    'id'          => 'email',
+                    'class'       => 'input',
+                ]) ?>
+            </div>
 
-    <div class="social-buttons">
-        <?= $this->Html->link('Google', '/auth/google', ['class' => 'button btn-google']) ?>
-        <?= $this->Html->link('GitHub', '/auth/github', ['class' => 'button btn-github']) ?>
-    </div>
+            <div class="field">
+                <label class="lab" for="password">Senha</label>
+                <?= $this->Form->control('password', [
+                    'label'       => false,
+                    'type'        => 'password',
+                    'required'    => true,
+                    'placeholder' => '••••••••',
+                    'id'          => 'password',
+                    'class'       => 'input',
+                ]) ?>
+            </div>
 
-    <div class="auth-footer">
-        Não tem conta? <?= $this->Html->link('Cadastre-se', ['controller' => 'Users', 'action' => 'register']) ?>
+            <?= $this->Form->button('Entrar', [
+                'class' => 'btn btn-primary btn-full',
+                'type'  => 'submit',
+            ]) ?>
+
+        <?= $this->Form->end() ?>
+
+        <div class="auth-footer">
+            Não tem conta? <?= $this->Html->link('Cadastre-se', ['controller' => 'Users', 'action' => 'register']) ?>
+        </div>
     </div>
 </div>

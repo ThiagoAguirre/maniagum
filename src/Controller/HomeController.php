@@ -9,6 +9,6 @@ class HomeController extends AppController
 {
     public function index(): ?Response
     {
-        return $this->redirect(['controller' => 'Users', 'action' => 'home']);
+        return $this->redirect(['controller' => 'Campaigns', 'action' => 'index']);
     }
 }

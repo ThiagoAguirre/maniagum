@@ -1,0 +1,32 @@
+/* Shared shell for preview/*.html cards.
+   Each card is a self-contained 700×N region. The asset name is
+   shown OUTSIDE the card by the host, so don't add a title here. */
+
+@import url('../colors_and_type.css');
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-tray);
+  color: var(--fg-1);
+  font: var(--t-body);
+  overflow: hidden;
+}
+body {
+  padding: 24px;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+.card-grid {
+  display: grid;
+  gap: var(--space-4);
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+.col { display: flex; flex-direction: column; gap: var(--space-2); }
+.spacer { flex: 1; }
+.meta-row { display: flex; gap: var(--space-4); align-items: center; }

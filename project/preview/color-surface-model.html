@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .surface-row { display:flex; gap:0; border-radius: var(--r-3); overflow:hidden; box-shadow: var(--shadow-tray); }
+  .surface { flex:1; padding: 20px 18px; display:flex; flex-direction:column; gap:6px; min-height:120px; justify-content:space-between; }
+  .surface .name { font: 13px/1 var(--font-sans); font-weight:600; color:var(--fg-1); }
+  .surface .hex { font: 11px/1 var(--font-mono); color:var(--fg-3); letter-spacing:0.04em; }
+  .surface .role { font: 11px/1.3 var(--font-sans); color:var(--ink-200); }
+</style>
+</head>
+<body>
+  <div class="surface-row">
+    <div class="surface" style="background: #0F1115;">
+      <div><div class="name">Table</div><div class="hex">#0F1115</div></div>
+      <div class="role">Deepest backdrop · battlemap edge</div>
+    </div>
+    <div class="surface" style="background: #171A21;">
+      <div><div class="name">Tray</div><div class="hex">#171A21</div></div>
+      <div class="role">Side panels · modals · chat column</div>
+    </div>
+    <div class="surface" style="background: #1F242C;">
+      <div><div class="name">Sleeve</div><div class="hex">#1F242C</div></div>
+      <div class="role">Cards inside a tray</div>
+    </div>
+    <div class="surface" style="background: #EFE3CA; color:#2B221A;">
+      <div><div class="name" style="color:#2B221A;">Parchment</div><div class="hex" style="color:#7A6C57;">#EFE3CA</div></div>
+      <div class="role" style="color:#4E4233;">Sheets · read-aloud · handouts</div>
+    </div>
+  </div>
+  <div class="meta" style="margin-top:14px;">The surface model · stage everything on these four layers</div>
+</body></html>

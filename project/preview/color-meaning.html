@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .mrow { display:grid; grid-template-columns: 1fr 1fr 1fr; gap:14px; }
+  .mset { display:flex; flex-direction:column; gap:6px; }
+  .mhead { font: 12px/1 var(--font-sans); font-weight:600; color:var(--fg-1); }
+  .msub  { font: 11px/1.3 var(--font-sans); color:var(--fg-3); margin-bottom:4px; }
+  .mrow .swatch { display:flex; align-items:center; gap:8px; padding: 6px 10px; border-radius: var(--r-2); }
+  .mrow .swatch .hex { font: 10px/1 var(--font-mono); letter-spacing:0.04em; opacity:0.9; }
+</style>
+</head>
+<body>
+  <div class="mrow">
+    <div class="mset">
+      <div class="mhead">Vermillion</div>
+      <div class="msub">Damage · low HP · the active turn</div>
+      <div class="swatch" style="background:#B0413E; color:#fff;">100<div class="spacer" style="flex:1"></div><div class="hex">#B0413E</div></div>
+      <div class="swatch" style="background:#8A2E2C; color:#fff;">200<div class="spacer" style="flex:1"></div><div class="hex">#8A2E2C</div></div>
+      <div class="swatch" style="background:#5C1E1D; color:#fff;">300<div class="spacer" style="flex:1"></div><div class="hex">#5C1E1D</div></div>
+    </div>
+    <div class="mset">
+      <div class="mhead">Moss</div>
+      <div class="msub">Healing · save success · passive</div>
+      <div class="swatch" style="background:#6F8B5A; color:#0F1115;">100<div class="spacer" style="flex:1"></div><div class="hex">#6F8B5A</div></div>
+      <div class="swatch" style="background:#56714A; color:#fff;">200<div class="spacer" style="flex:1"></div><div class="hex">#56714A</div></div>
+      <div class="swatch" style="background:#354632; color:#fff;">300<div class="spacer" style="flex:1"></div><div class="hex">#354632</div></div>
+    </div>
+    <div class="mset">
+      <div class="mhead">Lapis</div>
+      <div class="msub">Magic · information · spell tint</div>
+      <div class="swatch" style="background:#4A6FA5; color:#fff;">100<div class="spacer" style="flex:1"></div><div class="hex">#4A6FA5</div></div>
+      <div class="swatch" style="background:#36548A; color:#fff;">200<div class="spacer" style="flex:1"></div><div class="hex">#36548A</div></div>
+      <div class="swatch" style="background:#1F365A; color:#fff;">300<div class="spacer" style="flex:1"></div><div class="hex">#1F365A</div></div>
+    </div>
+  </div>
+  <div class="meta" style="margin-top:14px;">Meaning hues · never decorative, never mixed in one control</div>
+</body></html>

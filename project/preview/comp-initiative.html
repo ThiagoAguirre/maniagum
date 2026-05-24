@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .init { background:#171A21; border:1px solid #2A2F38; border-radius:var(--r-3); overflow:hidden; }
+  .it { display:flex; align-items:center; gap:12px; padding:10px 14px; border-bottom:1px solid #2A2F38; }
+  .it:last-child { border-bottom:none; }
+  .it.active { background: linear-gradient(90deg, rgba(226,180,92,0.10), transparent 60%); }
+  .it.active .ord { color:#E2B45C; }
+  .ord { font:700 13px var(--font-mono); color:var(--ink-300); width: 22px; text-align:right; font-variant-numeric: tabular-nums;}
+  .avt { width:32px; height:32px; border-radius:50%; display:grid; place-items:center; font:700 11px var(--font-sans); color:#EFE3CA; flex-shrink:0; box-shadow: 0 0 0 1px #B59866; }
+  .name { font:600 14px var(--font-sans); color:var(--fg-1); flex:1; }
+  .hp { font:13px var(--font-mono); color:var(--ink-200); font-variant-numeric: tabular-nums;}
+  .hp.bloody { color:#E89A98; }
+  .ac { font:11px var(--font-mono); color:var(--ink-300); padding-left:8px; border-left:1px solid #2A2F38;}
+  .ring { box-shadow: 0 0 0 2px #E2B45C, 0 0 12px -2px #E2B45C80; animation: candle-breath 2.4s cubic-bezier(0.2,0.6,0.2,1) infinite; }
+</style>
+</head>
+<body>
+  <div class="init">
+    <div class="it active"><div class="ord">1</div><div class="avt ring" style="background:#56714A;">BR</div><div class="name">Brennor</div><div class="hp">24 / 38</div><div class="ac">AC 18</div></div>
+    <div class="it"><div class="ord">2</div><div class="avt" style="background:#36548A;">EL</div><div class="name">Elwen</div><div class="hp">12 / 28</div><div class="ac">AC 13</div></div>
+    <div class="it"><div class="ord">3</div><div class="avt" style="background:#7A5A22;">G1</div><div class="name">Goblin scout</div><div class="hp bloody">4 / 22</div><div class="ac">AC 12</div></div>
+    <div class="it"><div class="ord">4</div><div class="avt" style="background:#7A5A22;">G2</div><div class="name">Goblin scout</div><div class="hp">11 / 22</div><div class="ac">AC 12</div></div>
+    <div class="it"><div class="ord">5</div><div class="avt" style="background:#1F365A;">SH</div><div class="name">Shaman</div><div class="hp">—</div><div class="ac">AC 14</div></div>
+  </div>
+</body></html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .sleeve { background:#1F242C; border:1px solid #2A2F38; border-radius:var(--r-3); padding:14px 16px; box-shadow: var(--shadow-tray); }
+  .stop { display:flex; align-items:baseline; gap:10px; margin-bottom:6px; }
+  .nm { font:600 18px var(--font-sans); color:var(--fg-1); }
+  .ty { font:11px/1 var(--font-mono); letter-spacing:0.06em; text-transform:uppercase; color:var(--ink-300); }
+  .rule { height:1px; background:#2A2F38; margin: 10px 0; }
+  .row { display:flex; gap:18px; }
+  .lbl { font:10px/1 var(--font-sans); font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-300); }
+  .val { font:600 16px var(--font-sans); color:var(--fg-1); font-variant-numeric: tabular-nums; }
+  .ab  { display:flex; flex-direction:column; align-items:center; gap:3px; }
+  .mod { color:#E2B45C; font:600 11px var(--font-mono); }
+  .actrow { display:flex; gap:10px; align-items:center; padding-top:4px; }
+  .actname { font:600 13px var(--font-sans); color:var(--fg-1); flex:1; }
+  .dmg { font:13px var(--font-mono); color:#E89A98; }
+</style>
+</head>
+<body>
+  <div class="sleeve">
+    <div class="stop">
+      <div class="nm">Goblin scout</div>
+      <div class="ty">small humanoid · neutral evil</div>
+    </div>
+    <div class="row" style="font:13px var(--font-sans); color:var(--ink-200); gap: 22px;">
+      <div><span class="lbl">AC</span> <span class="val" style="font-size:13px;">12</span></div>
+      <div><span class="lbl">HP</span> <span class="val" style="font-size:13px;">22 (5d6+5)</span></div>
+      <div><span class="lbl">Speed</span> <span class="val" style="font-size:13px;">30 ft</span></div>
+    </div>
+    <div class="rule"></div>
+    <div class="row" style="justify-content:space-around;">
+      <div class="ab"><div class="lbl">STR</div><div class="val">8</div><div class="mod">&minus;1</div></div>
+      <div class="ab"><div class="lbl">DEX</div><div class="val">14</div><div class="mod">+2</div></div>
+      <div class="ab"><div class="lbl">CON</div><div class="val">12</div><div class="mod">+1</div></div>
+      <div class="ab"><div class="lbl">INT</div><div class="val">10</div><div class="mod" style="color:var(--ink-300);">+0</div></div>
+      <div class="ab"><div class="lbl">WIS</div><div class="val">11</div><div class="mod" style="color:var(--ink-300);">+0</div></div>
+      <div class="ab"><div class="lbl">CHA</div><div class="val">8</div><div class="mod">&minus;1</div></div>
+    </div>
+    <div class="rule"></div>
+    <div class="actrow"><div class="actname">Scimitar</div><div class="dmg">1d6+2 slashing</div></div>
+    <div class="actrow"><div class="actname">Shortbow (80 / 320)</div><div class="dmg">1d6+2 piercing</div></div>
+  </div>
+</body></html>

@@ -74,7 +74,58 @@ return function (RouteBuilder $routes): void {
 
         $builder->connect('/pages/*', 'Pages::display');
 
+        // Campaigns
+        $builder->connect('/campaigns', ['controller' => 'Campaigns', 'action' => 'index']);
+        $builder->connect('/campaigns/add', ['controller' => 'Campaigns', 'action' => 'add']);
+        $builder->connect('/campaigns/join', ['controller' => 'Campaigns', 'action' => 'join']);
+        $builder->connect(
+            '/campaigns/{id}',
+            ['controller' => 'Campaigns', 'action' => 'view'],
+            ['id' => '[0-9a-f-]{36}', 'pass' => ['id']]
+        );
+        $builder->connect(
+            '/campaigns/{id}/edit',
+            ['controller' => 'Campaigns', 'action' => 'edit'],
+            ['id' => '[0-9a-f-]{36}', 'pass' => ['id']]
+        );
+        $builder->connect(
+            '/campaigns/{id}/delete',
+            ['controller' => 'Campaigns', 'action' => 'delete'],
+            ['id' => '[0-9a-f-]{36}', 'pass' => ['id']]
+        );
+        $builder->connect(
+            '/campaigns/{id}/play',
+            ['controller' => 'Sessions', 'action' => 'play'],
+            ['id' => '[0-9a-f-]{36}', 'pass' => ['id']]
+        );
+
         $builder->fallbacks();
+    });
+
+    // API — Map Layers (token via header X-CSRF-Token)
+    $routes->scope('/api', function (RouteBuilder $builder): void {
+        $builder->setRouteClass(DashedRoute::class);
+
+        $builder->connect(
+            '/campaigns/{id}/layers',
+            ['controller' => 'Api/MapLayers', 'action' => 'index', '_method' => 'GET'],
+            ['id' => '[0-9a-f-]{36}', 'pass' => ['id']]
+        );
+        $builder->connect(
+            '/campaigns/{id}/layers',
+            ['controller' => 'Api/MapLayers', 'action' => 'add', '_method' => 'POST'],
+            ['id' => '[0-9a-f-]{36}', 'pass' => ['id']]
+        );
+        $builder->connect(
+            '/layers/{id}',
+            ['controller' => 'Api/MapLayers', 'action' => 'update', '_method' => 'PATCH'],
+            ['id' => '[0-9a-f-]{36}', 'pass' => ['id']]
+        );
+        $builder->connect(
+            '/layers/{id}',
+            ['controller' => 'Api/MapLayers', 'action' => 'delete', '_method' => 'DELETE'],
+            ['id' => '[0-9a-f-]{36}', 'pass' => ['id']]
+        );
     });
 
     /*

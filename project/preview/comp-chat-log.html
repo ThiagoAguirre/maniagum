@@ -1,0 +1,27 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .log { background:#171A21; border:1px solid #2A2F38; border-radius:var(--r-3); padding: 10px 14px; }
+  .row { display:flex; gap:10px; padding:6px 0; align-items:baseline; border-bottom:1px solid #2A2F38; }
+  .row:last-child { border-bottom:none; }
+  .ts { font:11px var(--font-mono); color:var(--ink-300); width: 50px; flex-shrink:0; }
+  .who { font:600 13px var(--font-sans); width: 90px; flex-shrink:0; }
+  .who.dm { color:#E2B45C; }
+  .who.brennor { color:#B6CDA0; }
+  .who.elwen { color:#A4BDDD; }
+  .who.system { color:var(--ink-300); font-style:italic; }
+  .msg { font:14px/1.4 var(--font-sans); color:var(--fg-1); flex:1; }
+  .roll { display:inline-flex; align-items:center; gap:6px; padding:1px 8px; border-radius:var(--r-1); background:#00000060; color:#E2B45C; font:600 12px var(--font-mono); border:1px solid #2A2F38; }
+  .crit { color:#E89A98; border-color:#5C1E1D; }
+  .meta-msg { color:var(--ink-200); font-style:italic; }
+</style>
+</head>
+<body>
+  <div class="log">
+    <div class="row"><div class="ts">19:42</div><div class="who dm">DM</div><div class="msg">"The chapel doors stand open. A single candle burns inside, unmoving."</div></div>
+    <div class="row"><div class="ts">19:43</div><div class="who brennor">Brennor</div><div class="msg">I draw my sword and step in.</div></div>
+    <div class="row"><div class="ts">19:43</div><div class="who system">rolled</div><div class="msg"><span class="roll">Perception · 1d20+3 → 17</span></div></div>
+    <div class="row"><div class="ts">19:44</div><div class="who elwen">Elwen</div><div class="msg">I cast <i>bless</i> on the party as a bonus action.</div></div>
+    <div class="row"><div class="ts">19:44</div><div class="who system">rolled</div><div class="msg"><span class="roll crit">Attack · 1d20+5 → 20 critical</span> &nbsp; <span class="roll">Damage · 2d8+3 → 14 slashing</span></div></div>
+  </div>
+</body></html>

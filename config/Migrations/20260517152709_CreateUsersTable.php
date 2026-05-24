@@ -9,6 +9,10 @@ class CreateUsersTable extends BaseMigration
     {
         $this->execute('CREATE EXTENSION IF NOT EXISTS "pgcrypto"');
 
+        if ($this->hasTable('users')) {
+            return;
+        }
+
         $this->table('users', ['id' => false, 'primary_key' => ['id']])
             ->addColumn('id', 'uuid', [
                 'default' => null,

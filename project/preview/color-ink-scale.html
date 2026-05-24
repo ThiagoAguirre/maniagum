@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .swatch-row { display:grid; grid-template-columns: repeat(5, 1fr); gap:8px; }
+  .swatch { border-radius: var(--r-2); padding: 14px; min-height: 90px; display:flex; flex-direction:column; justify-content:space-between; border: 1px solid var(--ink-rule); }
+  .swatch .label { font: 12px/1 var(--font-sans); font-weight:600; }
+  .swatch .hex { font: 10px/1 var(--font-mono); letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+  <div class="swatch-row">
+    <div class="swatch" style="background:#E6E2D8; color:#0F1115;"><div class="label">ink-100</div><div class="hex">#E6E2D8</div></div>
+    <div class="swatch" style="background:#C2BCAD; color:#0F1115;"><div class="label">ink-200</div><div class="hex">#C2BCAD</div></div>
+    <div class="swatch" style="background:#8A8472; color:#0F1115;"><div class="label">ink-300</div><div class="hex">#8A8472</div></div>
+    <div class="swatch" style="background:#555160; color:#E6E2D8;"><div class="label">ink-400</div><div class="hex">#555160</div></div>
+    <div class="swatch" style="background:#2A2F38; color:#E6E2D8;"><div class="label">ink-rule</div><div class="hex">#2A2F38</div></div>
+  </div>
+  <div class="meta" style="margin-top:12px;">Ink scale · foreground &amp; rules on the dark surfaces</div>
+  <div style="margin-top:14px; padding:14px 16px; background:#171A21; border-radius:var(--r-2); border:1px solid #2A2F38;">
+    <div style="color:#E6E2D8;">Primary — the goblin scout drops to 0 HP.</div>
+    <div style="color:#C2BCAD; margin-top:4px; font-size:14px;">Secondary — Brennor is still concentrating on <i>bless</i>.</div>
+    <div style="color:#8A8472; margin-top:4px; font-size:13px;">Tertiary — Round 4 · 00:42 since last action</div>
+  </div>
+</body></html>

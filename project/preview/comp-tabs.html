@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .tabs { display:flex; gap:0; background:#0F1115; border-bottom:1px solid #2A2F38; padding: 0 4px; }
+  .tab { padding: 10px 14px; font:600 13px var(--font-sans); color:var(--ink-200); cursor:pointer; border-bottom: 2px solid transparent; display:flex; align-items:center; gap:8px; }
+  .tab:hover { color:var(--fg-1); }
+  .tab.on  { color:var(--candle-50); border-bottom-color: var(--candle-100); }
+  .tab .ct { background:#1F242C; color:var(--ink-200); padding: 1px 6px; border-radius: var(--r-pill); font:600 10px var(--font-mono); }
+  .tab.on .ct { background:#7A5A22; color:#F6E4B5; }
+  .seg { display:inline-flex; background:#0F1115; border:1px solid #2A2F38; border-radius:var(--r-2); padding:2px; gap:2px; }
+  .seg button { background:transparent; color:var(--ink-200); border:none; padding: 5px 12px; font:600 12px var(--font-sans); border-radius:3px; cursor:pointer; }
+  .seg button.on { background:#1F242C; color:var(--candle-50); box-shadow: 0 1px 0 #00000040; }
+</style>
+</head>
+<body>
+  <div class="tabs">
+    <div class="tab on">Map <span class="ct">3</span></div>
+    <div class="tab">Combat <span class="ct">2</span></div>
+    <div class="tab">Chat</div>
+    <div class="tab">Journal</div>
+    <div class="tab">Players</div>
+  </div>
+  <div style="height: 16px;"></div>
+  <div style="display:flex; gap:14px; align-items:center;">
+    <div class="seg">
+      <button class="on">Token</button>
+      <button>Wall</button>
+      <button>Light</button>
+      <button>Fog</button>
+    </div>
+    <div class="meta">Segmented control · battlemap tool selector</div>
+  </div>
+</body></html>

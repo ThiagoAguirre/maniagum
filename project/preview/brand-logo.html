@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .logo-row { display:flex; align-items:center; gap: 48px; padding: 8px 4px; }
+  .mark-circle { width: 96px; height: 96px; border-radius: 50%; background: #0F1115; box-shadow: 0 0 0 2px #B59866, var(--shadow-tray); display:grid; place-items:center; }
+  .wordmark { display:flex; flex-direction:column; gap:4px; }
+  .wordmark .name { font: 600 36px/1 var(--font-display); letter-spacing: 0.06em; color: var(--candle-50); }
+  .wordmark .sub  { font: 11px/1 var(--font-mono); letter-spacing:0.16em; text-transform:uppercase; color: var(--ink-300); }
+  .stamp { display:inline-flex; align-items:center; gap:8px; padding: 5px 12px; border-radius: var(--r-1); background:#0F1115; border:1px solid #2A2F38; font:600 11px var(--font-mono); letter-spacing:0.1em; text-transform:uppercase; color:var(--candle-50); }
+</style>
+</head>
+<body>
+  <div class="logo-row">
+    <div class="mark-circle">
+      <!-- d20 silhouette mark -->
+      <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+        <polygon points="32,4 60,20 60,44 32,60 4,44 4,20" stroke="#E2B45C" stroke-width="2" fill="#0F1115"/>
+        <polygon points="32,4 60,20 32,32" stroke="#B59866" stroke-width="1" fill="none"/>
+        <polygon points="32,4 4,20 32,32" stroke="#B59866" stroke-width="1" fill="none"/>
+        <polygon points="60,20 60,44 32,32" stroke="#B59866" stroke-width="1" fill="none"/>
+        <polygon points="4,20 4,44 32,32" stroke="#B59866" stroke-width="1" fill="none"/>
+        <polygon points="32,60 60,44 32,32" stroke="#B59866" stroke-width="1" fill="none"/>
+        <polygon points="32,60 4,44 32,32" stroke="#B59866" stroke-width="1" fill="none"/>
+        <text x="32" y="36" text-anchor="middle" font-family="Cinzel, serif" font-size="14" font-weight="700" fill="#E2B45C">XX</text>
+      </svg>
+    </div>
+    <div class="wordmark">
+      <div class="name">MANIAGUM</div>
+      <div class="sub">A virtual tabletop</div>
+      <div style="margin-top:10px;"><span class="stamp">v 0.4 · alpha</span></div>
+    </div>
+  </div>
+</body></html>

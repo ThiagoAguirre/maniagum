@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .tray { background:#171A21; border:1px solid #2A2F38; border-radius:var(--r-3); padding: 12px 14px; box-shadow: var(--shadow-tray); }
+  .row1 { display:flex; gap:8px; align-items:center; margin-bottom:10px;}
+  .quick { display:inline-flex; align-items:center; justify-content:center; gap:4px; padding: 6px 10px; background:#0F1115; border:1px solid #2A2F38; border-radius:var(--r-2); font:600 12px/1 var(--font-mono); color:#E6E2D8; cursor:pointer; min-width: 36px;}
+  .quick:hover { border-color:#7A5A22; color:#E2B45C; }
+  .composer { background:#0F1115; border:1px solid #2A2F38; border-radius:var(--r-2); padding: 8px 12px; display:flex; align-items:center; gap: 10px; }
+  .slash { color:#E2B45C; font:600 14px var(--font-mono); }
+  .formula { font:14px var(--font-mono); color:#E6E2D8; flex:1; }
+  .cursor { display:inline-block; width:8px; height:18px; background:#E2B45C; vertical-align:middle; animation: blink 1s steps(2) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .send { background:#E2B45C; color:#2B221A; border:none; padding:6px 10px; font:600 12px var(--font-sans); border-radius:var(--r-1); cursor:pointer; }
+  .opts { display:flex; gap:14px; margin-top:10px; font:11px var(--font-mono); color:var(--ink-300); }
+  .opts span { color:var(--candle-50); }
+</style>
+</head>
+<body>
+  <div class="tray">
+    <div class="row1">
+      <button class="quick">d4</button>
+      <button class="quick">d6</button>
+      <button class="quick">d8</button>
+      <button class="quick">d10</button>
+      <button class="quick" style="color:#E2B45C; border-color:#7A5A22;">d20</button>
+      <button class="quick">d100</button>
+      <div style="flex:1"></div>
+      <button class="quick" title="Advantage">adv</button>
+      <button class="quick" title="Disadvantage">dis</button>
+    </div>
+    <div class="composer">
+      <span class="slash">/r</span>
+      <span class="formula">1d20+5 attack<span class="cursor"></span></span>
+      <button class="send">Roll &nbsp;↵</button>
+    </div>
+    <div class="opts">
+      <div><span>↑</span> previous formula</div>
+      <div><span>⌘↵</span> roll for everyone</div>
+      <div><span>?</span> macro library</div>
+    </div>
+  </div>
+</body></html>

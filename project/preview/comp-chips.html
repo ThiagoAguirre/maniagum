@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .chip { display:inline-flex; align-items:center; gap:6px; padding:3px 9px; border-radius: var(--r-pill); font:600 11px/1 var(--font-sans); letter-spacing:0.06em; text-transform:uppercase; border:1px solid; }
+  .chip-c { background:#1F242C; color:#E2B45C; border-color:#7A5A22; }
+  .chip-v { background:#2A1717; color:#E89A98; border-color:#5C1E1D; }
+  .chip-m { background:#1B231A; color:#B6CDA0; border-color:#354632; }
+  .chip-l { background:#172234; color:#A4BDDD; border-color:#1F365A; }
+  .chip-n { background:#1F242C; color:#C2BCAD; border-color:#2A2F38; }
+  .dot { width:6px; height:6px; border-radius:50%; background: currentColor; }
+  .row-cc { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px; }
+</style>
+</head>
+<body>
+  <div class="row-cc">
+    <span class="chip chip-v"><span class="dot"></span>Bloodied</span>
+    <span class="chip chip-m"><span class="dot"></span>Blessed</span>
+    <span class="chip chip-l"><span class="dot"></span>Concentration</span>
+    <span class="chip chip-c"><span class="dot"></span>Active turn</span>
+    <span class="chip chip-n">Prone</span>
+    <span class="chip chip-n">Charmed</span>
+    <span class="chip chip-n">Poisoned (3)</span>
+  </div>
+  <div class="row-cc" style="margin-top:18px; gap:8px;">
+    <span style="font:11px var(--font-mono); color:var(--ink-300); letter-spacing:0.06em;">DAMAGE</span>
+    <span class="chip chip-v">8 piercing</span>
+    <span class="chip chip-v">2d6 fire</span>
+    <span class="chip chip-m">+3 healed</span>
+  </div>
+  <div class="meta" style="margin-top:14px;">Chips · status conditions · damage / healing · always semantic, never decorative</div>
+</body></html>

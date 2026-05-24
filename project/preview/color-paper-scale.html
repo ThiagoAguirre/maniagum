@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .pswatch-row { display:grid; grid-template-columns: repeat(5, 1fr); gap:8px; }
+  .pswatch { border-radius: var(--r-2); padding: 14px; min-height: 90px; display:flex; flex-direction:column; justify-content:space-between; }
+  .pswatch .label { font: 12px/1 var(--font-sans); font-weight:600; }
+  .pswatch .hex { font: 10px/1 var(--font-mono); letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+  <div class="pswatch-row">
+    <div class="pswatch" style="background:#EFE3CA; color:#2B221A;"><div class="label">parchment</div><div class="hex">#EFE3CA</div></div>
+    <div class="pswatch" style="background:#E3D4B1; color:#2B221A;"><div class="label">parchment-2</div><div class="hex">#E3D4B1</div></div>
+    <div class="pswatch" style="background:#2B221A; color:#EFE3CA;"><div class="label">paper-100</div><div class="hex">#2B221A</div></div>
+    <div class="pswatch" style="background:#4E4233; color:#EFE3CA;"><div class="label">paper-200</div><div class="hex">#4E4233</div></div>
+    <div class="pswatch" style="background:#B59866; color:#2B221A;"><div class="label">paper-rule</div><div class="hex">#B59866</div></div>
+  </div>
+  <div class="meta" style="margin-top:12px;">Paper scale · ink-on-parchment, for sheets and read-aloud</div>
+  <div class="surface-parchment" style="margin-top:14px; padding:16px 20px; border-radius: var(--r-2); border-top: 1px solid #B59866; border-bottom: 1px solid #B59866;">
+    <div style="font:600 16px/1 var(--font-serif); color:#2B221A;">Item · Sunset Cape</div>
+    <div style="font: 14px/1.5 var(--font-serif); color:#4E4233; margin-top:6px;">Wondrous item, uncommon (requires attunement)</div>
+    <div style="height:1px; background:#B59866; margin:10px 0; opacity:0.6;"></div>
+    <div style="font: 14px/1.5 var(--font-serif); color:#2B221A;">While wearing this cape at dusk, you may cast <i>misty step</i> once without expending a spell slot.</div>
+  </div>
+</body></html>
